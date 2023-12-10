@@ -16,7 +16,7 @@
       
     - description: string
       
-- editorsPicksList : list[4]
+- editorsPicksList : map[4]
   
   - features
     
