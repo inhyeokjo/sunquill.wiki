@@ -10,14 +10,18 @@ third party (-4000 ~ -4999)
 
 
 # 400 Bad Request
-
 ## PaginationException(-3000)
 ## QueryParameterException(-3001)
 ## PathVariableException(-3002)
 
 # 401 Unauthorized
+## AuthTokenNotFound(-1000)
+## AuthTokenExpired(-1001)
+## RefreshTokenNotFound(-1002)
+## RefreshTokenExpired(-1003)
 
 # 403 Forbidden
+## 
 
 # 404 Not Found
 ## PageNotFoundException(-3100)
