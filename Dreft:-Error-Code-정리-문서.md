@@ -21,6 +21,10 @@ third party (-4000 ~ -4999)
 ## RefreshTokenExpired(-1003)
 ## EmailNotFound(-2000)
 ## WrongPassword(-3003)
+## TokenTypeException(-3004)
+토큰 payload에 명시 되어 있는 Auth/Refresh 값과 요청한 토큰 사용 방식이 다를 때 발생하는 에러.
+## JwtTokenParsingException(-3005)
+Jwt 토큰을 파싱 하는데 실패하는 경우 발생하는 에러.
 
 # 403 Forbidden
 ## 
