@@ -33,6 +33,5 @@ Jwt 토큰을 파싱 하는데 실패하는 경우 발생하는 에러.
 ## MethodNotAllowdException(-3101)
 
 # 500
-## MemberNotFoundException(-2001)
-## AdminUserNotFoundException(-2002)
+## DataNotFoundException(-2001)
  
