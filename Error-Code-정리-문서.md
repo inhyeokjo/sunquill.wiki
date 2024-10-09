@@ -35,4 +35,5 @@ Jwt 토큰을 파싱 하는데 실패하는 경우 발생하는 에러.
 # 500
 ## DataNotFoundException(-2001)
 ## FileReadFailedException(-2002)
+## S3FileUploadException(-2003)
  
